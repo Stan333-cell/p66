@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  overflow-x: hidden; /* Only hide horizontal */
+  overflow-y: auto;   /* Allow vertical scroll */
+}
